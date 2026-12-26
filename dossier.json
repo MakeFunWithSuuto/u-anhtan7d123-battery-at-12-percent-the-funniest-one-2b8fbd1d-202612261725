@@ -1,0 +1,9 @@
+{
+  "competition": "u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d",
+  "title": "Battery at 12 Percent: The Funniest One-Line Excuse",
+  "entry": "You unplugged me at 88% and called it full, so I died at 12% and called it even.",
+  "length": 80,
+  "bytes": 80,
+  "output_path": "/output/entry.txt",
+  "runtime": "node22"
+}
