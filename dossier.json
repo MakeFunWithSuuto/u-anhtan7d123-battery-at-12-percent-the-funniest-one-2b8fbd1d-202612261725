@@ -1,9 +1,9 @@
 {
   "competition": "u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d",
   "title": "Battery at 12 Percent: The Funniest One-Line Excuse",
-  "entry": "It was 6:02 and your boss typed \"quick question.\" I faked our deaths.",
-  "length": 69,
-  "bytes": 69,
+  "entry": "Your boss typed \"quick question\" at 12%, so I faked our deaths. Stay down.",
+  "length": 74,
+  "bytes": 74,
   "output_path": "/output/entry.txt",
   "runtime": "node22"
 }
